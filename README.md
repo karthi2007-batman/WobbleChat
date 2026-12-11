@@ -57,3 +57,17 @@ The homepage now includes a responsive animated 3D-style hero, CSS mascot, float
 - FunTalk prompts: generate a silly conversation prompt and share it in chat.
 
 The meme maker and camera captures use the existing room upload endpoint and therefore inherit its 200 MB server-side file limit.
+
+
+## Platform creator live monitor
+
+- Open `/creator` to sign in to the private platform-wide creator dashboard.
+- In Render, add an environment variable named `CREATOR_PASSWORD` and set a long, unique password. Never put this password in source code or commit it to GitHub.
+- The dashboard shows room names/codes, member online status, sent room messages, attachments, and room audit activity. New messages and presence changes stream live.
+- It does not capture unsent drafts, private device data, or passwords. Room members are shown a notice that submitted room messages may be viewed by the platform creator and room admins.
+- Creator sessions are held in server memory and end when the service restarts.
+
+## Direct room invites and creator room access
+- Share invites use `/join/ROOMCODE`; opening the link automatically submits the room code and joins the visitor with an auto-generated nickname (they can change it later).
+- The private `/creator` dashboard has an **Open this room** view for every group. It is creator-only and does not require the room code or add the creator as a visible member.
+- The visual theme uses an original green/black alien-tech control-room aesthetic inspired by animated sci-fi interfaces; it does not include official Ben 10 characters, logos, or artwork.
