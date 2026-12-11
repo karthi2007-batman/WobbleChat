@@ -71,3 +71,52 @@ input:focus,textarea:focus{border-color:#b7ff3c!important;box-shadow:0 0 0 3px #
 .share-code,.invite-link{border:1px solid #75bd4c;background:#08160d;color:#d6ff91;padding:12px;border-radius:12px;overflow-wrap:anywhere}
 .invite-link{margin:10px 0;font-size:12px;color:#b9d9bc}
 @media(max-width:700px){.welcome{width:min(100% - 24px,1100px)}.landing-nav{gap:10px}.feature-grid{grid-template-columns:1fr 1fr}}
+
+
+/* WobbleChat Omni-inspired interface: original alien-tech styling, not official franchise artwork. */
+:root{--omni:#a8ff32;--omni2:#39e879;--omni-bg:#07120c;--omni-panel:#0c1b12;--omni-line:#28543a}
+body{background:#050b08;color:#f2ffe9}
+.bg-orb{background:radial-gradient(circle,#35e87938,transparent 68%);filter:blur(18px)}
+.welcome.landing{background:radial-gradient(ellipse at 50% -12%,#173f27 0,#0a1b11 42%,#050b08 78%);color:#f1ffe9;overflow:hidden;position:relative}
+.welcome.landing:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.2;background-image:linear-gradient(#8cff4215 1px,transparent 1px),linear-gradient(90deg,#8cff4215 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 80%)}
+.landing-nav{border-bottom:1px solid #a8ff3225;background:#06110bd9;backdrop-filter:blur(18px)}
+.brand-mark{color:#07120c!important;background:linear-gradient(135deg,#c8ff54,#39e879)!important;box-shadow:0 0 24px #a8ff3240}
+.brand,.landing-brand{color:#f4ffe9!important;letter-spacing:.1em}
+.brand-light{color:var(--omni)!important}
+.nav-links a{color:#c2d9c6}.nav-links a.active,.nav-links a:hover{color:var(--omni)}
+.theme-switch{border:1px solid #78b94b!important;background:#102319!important;color:#dfffca!important}
+.eyebrow,.card-kicker{color:#baff63!important;letter-spacing:.16em}
+.hero-copy-block h1{color:#f4ffe9;text-transform:uppercase;letter-spacing:-.055em;text-shadow:0 8px 35px #000}
+.gradient-word{background:linear-gradient(100deg,#e6ff9b,#a8ff32 48%,#35e879);-webkit-background-clip:text;background-clip:text;color:transparent}
+.underline-word{color:#b9ff63;text-decoration-color:#42e982}
+.hero-copy,.section-heading p,.step-card p,.feature-card p,.vibe-banner p{color:#b4cbb8!important}
+.cta-create,.primary-btn{background:linear-gradient(115deg,#d4ff68,#8cff2f 48%,#37e879)!important;color:#06120b!important;border:1px solid #d9ff8a!important;box-shadow:0 10px 34px #72f33b35, inset 0 1px #fff8!important}
+.cta-join,.secondary-btn{background:#10271a!important;color:#eaffdf!important;border:1px solid #5c9c50!important}
+.hero-visual .orbit{border-color:#a8ff324d!important;box-shadow:0 0 30px #72ff3a16}
+.mascot{filter:drop-shadow(0 0 25px #83ff4260)}
+.mascot-face{background:linear-gradient(145deg,#caff57,#37d96e)!important;border:5px solid #e4ffad!important}
+.mascot-eye{color:#08200e!important}.mascot-mouth{border-color:#08200e!important}
+.preview-window{background:linear-gradient(145deg,#122a1b,#08140d)!important;border:1px solid #6aa34e!important;box-shadow:0 22px 65px #000b,0 0 32px #72ff3a22!important}
+.preview-top{background:#1a3824!important;color:#efffe4!important}.preview-code{color:#c5ff65!important}
+.preview-chat-row,.preview-input{color:#e9f8e7!important}.preview-input{background:#08140d!important;border-color:#365b3d!important}
+.entry-card,.feature-card,.step-card,.vibe-banner{background:linear-gradient(145deg,#11271a,#09150e)!important;border:1px solid #315d3c!important;color:#f0ffe9!important;box-shadow:0 16px 44px #0006,inset 0 1px #d5ff4210!important}
+.entry-card h2,.feature-card h3,.step-card h3,.section-heading h2,.vibe-banner h2{color:#f3ffe9!important}
+.entry-card input,.code-input{background:#06110b!important;color:#f1ffe9!important;border:1px solid #456d49!important}
+.entry-card input:focus{outline:2px solid #a8ff3266;border-color:#b8ff56}
+.card-icon,.feature-card>span,.step-card>span{filter:drop-shadow(0 0 12px #a8ff3240)}
+.feature-purple,.feature-blue,.feature-pink,.feature-orange,.feature-green,.feature-yellow{border-color:#315d3c!important}
+.vibe-banner{background:radial-gradient(ellipse at 85% 50%,#1a4927,#0b1b11 65%)!important}
+.landing-footer{border-top:1px solid #315d3c!important;color:#a9c2ac!important}
+.chat-shell{background:#06110b!important;color:#efffe9!important}
+.sidebar{background:linear-gradient(180deg,#0e2115,#07120c)!important;border-right:1px solid #28543a!important}
+.room-card,.you-chip,.admin-panel,.funtalk-panel,.call-panel{background:#102319!important;border-color:#315d3c!important;color:#edffe8!important}
+.chat-header{background:#0b1a11!important;border-bottom:1px solid #28543a!important}
+.chat-header h2,.room-meta strong,.member-name,.chat-title-wrap{color:#f0ffe9!important}
+.messages{background:radial-gradient(ellipse at 50% 0,#10251a,#07120c 68%)!important}
+.message-bubble,.admin-message{background:#11251a!important;border:1px solid #31583b!important;color:#efffe9!important}
+.message-bubble.own{background:#19351f!important;border-color:#70b744!important}
+.message-input-wrap,.composer,.chat-composer{background:#0b1a11!important;border-color:#31583b!important}
+#messageInput{background:#06110b!important;color:#f2ffe9!important;border-color:#456d49!important}
+button,.invite-btn,.icon-btn,.leave-btn{transition:transform .16s ease,filter .16s ease,box-shadow .16s ease}
+button:hover,.invite-btn:hover,.icon-btn:hover{filter:brightness(1.12);box-shadow:0 0 18px #a8ff3220}
+@media(max-width:760px){.landing-nav{padding-inline:16px}.nav-links{display:none}.hero-visual{opacity:.92}.entry-grid{gap:14px}}

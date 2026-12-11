@@ -71,3 +71,9 @@ The meme maker and camera captures use the existing room upload endpoint and the
 - Share invites use `/join/ROOMCODE`; opening the link automatically submits the room code and joins the visitor with an auto-generated nickname (they can change it later).
 - The private `/creator` dashboard has an **Open this room** view for every group. It is creator-only and does not require the room code or add the creator as a visible member.
 - The visual theme uses an original green/black alien-tech control-room aesthetic inspired by animated sci-fi interfaces; it does not include official Ben 10 characters, logos, or artwork.
+
+
+## Creator live room access and Omni-inspired theme
+- The main WobbleChat interface uses an original green alien-tech / futuristic HUD visual theme inspired by the requested sci-fi aesthetic; it does not use official Ben 10 logos or artwork.
+- The private `/creator` dashboard can open any room without a room code or membership. The room inspector refreshes live as new messages, edits, and deletions arrive. This is a creator-only read view, not an ordinary member session.
+- Share links use `/join/ROOMCODE` and automatically submit the room code for the invited person.
